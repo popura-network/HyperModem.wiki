@@ -1,4 +1,4 @@
-**Device criteria: **
+**Device criteria**
 
 - should be supported by OpenWrt
 - have open source wireless drivers (ath9k, ath10k, mt76) 
