@@ -1,11 +1,14 @@
-Device criteria: 
+**Device criteria: **
 
 - should be supported by OpenWrt
 - have open source wireless drivers (ath9k, ath10k, mt76) 
 - at least 16MB flash
 - at least 64MB RAM
 
-*Total: 397*
+Some of these devices might have limited functionality, work unstable and require complex manipulations to install custom firmware. 
+Check the device page at OpenWrt website before you pick one.
+
+**Total: 397**
 
 * 8devices Carambola 2 
 * 8devices Habanero DVK 
